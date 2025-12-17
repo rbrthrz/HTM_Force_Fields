@@ -1,0 +1,551 @@
+[ bondedtypes ]
+; bonds   angles dihedrals impropers
+    1        1        3        2
+
+[ TPD ]
+ [ atoms ]
+ C1     C            -0.349886   1
+ CN1    CN            0.458795   1
+ C2     C            -0.283429   1
+ C3     C            -0.116260   1
+ C4     C            -0.204835   1
+ C5     C            -0.087695   1
+ NT1    NT           -0.550019   1
+ CN2    CN            0.445418   1
+ C6     C            -0.520885   1
+ C7     C             0.472790   1
+ C8     C            -0.390242   1
+ C9     C            -0.090411   1
+ C10    C            -0.316620   1
+ CM1    CM           -0.585518   1
+ CN3    CN            0.482079   1
+ C11    C            -0.376920   1
+ C12    C            -0.132051   1
+ CB1    CB            0.031205   1
+ C13    C            -0.124770   1
+ C14    C            -0.405062   1
+ CB2    CB            0.045096   1
+ C15    C            -0.170350   1
+ C16    C            -0.293380   1
+ CN4    CN            0.420146   1
+ C17    C            -0.283999   1
+ C18    C            -0.189040   1
+ NT2    NT           -0.581420   1
+ CN5    CN            0.498077   1
+ C19    C            -0.312112   1
+ C20    C            -0.106620   1
+ C21    C            -0.219964   1
+ C22    C            -0.089875   1
+ C23    C            -0.335602   1
+ CN6    CN            0.528697   1
+ C24    C            -0.604607   1
+ C25    C             0.528409   1
+ C26    C            -0.481724   1
+ C27    C            -0.003097   1
+ C28    C            -0.440523   1
+ CM2    CM           -0.579005   1
+ H1     H             0.223023   1
+ H2     H             0.196864   1
+ H3     H             0.135115   1
+ H4     H             0.193465   1
+ HM1    HM            0.147820   1
+ HM2    HM            0.155658   1
+ HM3    HM            0.147244   1
+ H5     H             0.176319   1
+ H6     H             0.141601   1
+ H7     H             0.152997   1
+ H8     H             0.141786   1
+ H9     H             0.179917   1
+ H10    H             0.172809   1
+ H11    H             0.153880   1
+ H12    H             0.151397   1
+ H13    H             0.177033   1
+ H14    H             0.141129   1
+ H15    H             0.190637   1
+ H16    H             0.208188   1
+ H17    H             0.144809   1
+ H18    H             0.215219   1
+ H19    H             0.190831   1
+ H20    H             0.152807   1
+ H21    H             0.178011   1
+ H22    H             0.163287   1
+ H23    H             0.143161   1
+ H24    H             0.148800   1
+ H25    H             0.139946   1
+ HM4    HM            0.159925   1
+ HM5    HM            0.152801   1
+ HM6    HM            0.155665   1
+ H26    H             0.183060   1
+
+
+ [ bonds ]
+ C1 H26 
+ C1 CN1 
+ C1 C5 
+ CN1 NT1
+ CN1 C2 
+ C2 H22 
+ C2 C3 
+ C3 C4 
+ C3 H23 
+ C4 C5 
+ C4 H24 
+ C5 H25 
+ NT1 CN2
+ NT1 CN3
+ CN2 C10
+ CN2 C6 
+ C6 C7 
+ C6 H18 
+ C7 C8 
+ C7 CM1 
+ C8 H19 
+ C8 C9 
+ C9 H20 
+ C9 C10 
+ C10 H21
+ CM1 HM6
+ CM1 HM5
+ CM1 HM4
+ CN3 C14
+ CN3 C11
+ C11 C12
+ C11 H15
+ C12 CB1
+ C12 H14
+ CB1 C13
+ CB1 CB2
+ C13 H17
+ C13 C14
+ C14 H16
+ CB2 C18
+ CB2 C15
+ C15 C16
+ C15 H11
+ C16 CN4
+ C16 H10
+ CN4 C17
+ CN4 NT2
+ C17 H13
+ C17 C18
+ C18 H12
+ NT2 CN5
+ NT2 CN6
+ CN5 C23
+ CN5 C19
+ C19 C20
+ C19 H5 
+ C20 C21
+ C20 H6 
+ C21 C22
+ C21 H7 
+ C22 H8 
+ C22 C23
+ C23 H9 
+ CN6 C28
+ CN6 C24
+ C24 C25
+ C24 H1 
+ C25 C26
+ C25 CM2
+ C26 C27
+ C26 H2 
+ C27 H3 
+ C27 C28
+ C28 H4 
+ CM2 HM3
+ CM2 HM2
+ CM2 HM1
+
+
+
+
+
+ [ dihedrals ]
+ CN1  NT1  CN2 C6
+ CN1  NT1  CN2 C10
+ CN1  NT1  CN3 C11
+ CN1  NT1  CN3 C14
+ CN2  NT1  CN1 C1
+ CN2  NT1  CN1 C2
+ CN2  NT1  CN3 C11
+ CN2  NT1  CN3 C14
+ CN3  NT1  CN1 C1
+ CN3  NT1  CN1 C2
+ CN3  NT1  CN2 C6
+ CN3  NT1  CN2 C10
+
+
+ CN4   NT2  CN5  C19 
+ CN4   NT2  CN5  C23  
+ CN4   NT2  CN6  C24  
+ CN4   NT2  CN6  C28  
+ CN5   NT2  CN4  C17 
+ CN5   NT2  CN4  C16 
+ CN5   NT2  CN6  C24  
+ CN5   NT2  CN6  C28  
+ CN6   NT2  CN4  C17 
+ CN6   NT2  CN4  C16 
+ CN6   NT2  CN5  C19 
+ CN6   NT2  CN5  C23  
+
+ C13   CB1  CB2  C18
+ C12   CB1  CB2  C15
+
+
+  C24  C25 CM2 HM1
+  C27  C26 CM2 HM1
+  C24  C25 CM2 HM2
+  C27  C26 CM2 HM2
+  C24  C25 CM2 HM3
+  C27  C26 CM2 HM3
+
+   C6  C7 CM1 HM4
+   C9  C8 CM1 HM4
+   C6  C7 CM1 HM5
+   C9  C8 CM1 HM5
+   C6  C7 CM1 HM6
+   C9  C8 CM1 HM6
+
+
+
+[ impropers ]
+
+   NT1    CN1  CN2  CN3
+   NT2    CN4  CN5  CN6
+    
+   NT1    C2   C3  C4 
+   NT1    C1   C5  C4     
+   NT1    C6   C7  C8          
+   NT1    C10   C9  C8          
+   NT1    C11  C12 CB1            
+   NT1    C14  C13 CB1           
+
+   NT2    C16   C15   CB2                         
+   NT2    C17   C18   CB2                        
+   NT2    C19   C20   C21     
+   NT2    C23   C22   C21                        
+   NT2    C28   C27   C26                        
+   NT2    C24   C25   C26  
+
+   C1    CN1  C2   H22 
+   CN1   C2   C3   H23  
+   C2    C3   C4   H24  
+   C3    C4   C5   H25  
+   C4    C5   C1   H26  
+   C6    CN2  C10  H21  
+   CN2   C6   C7   CM1 
+   C10   CN2  C6   H18 
+   C6    C7   C8   H19  
+   C7    C8   C9   H20  
+   C8    C9   C10  H21   
+   C11   CN3  C14  H16   
+   CN3   C11  C12  H14   
+   C11   C12  CB1  CB2   
+   C12   CB1  C13  H17 
+   CB1   C13  C14  H16
+   C14   CN3  C11  H15 
+
+   C16   CN4  C17  H13  
+   CN4   C17  C18  H12  
+   C17   C18  CB2  CB1  
+   C18   CB2  C15  H11  
+   CB2   C15  C16  H10  
+
+   C19   CN5  C23  H9  
+   CN5   C23  C22  H8  
+   C23   C22  C21  H7  
+   C22   C21  C20  H6  
+   C21   C20  C19  H5  
+
+   C24   CN6  C28  H4  
+   CN6   C28  C27  H3  
+   C28   C27  C26  H2  
+   C27   C26  C25  CM2  
+   C26   C25  C24  H1  
+
+   CN1 C2 C3 C4
+   C2  C3 C4 C5
+   C3  C4 C5 C1
+   C4  C5 C1 CN1
+   C5  C1 CN1 C2
+   C1  CN1 C2 C3
+
+   CN2 C6 C7 C8
+   C6  C7 C8 C9
+   C7  C8 C9 C10
+   C8  C9 C10 CN2
+   C9  C10 CN2 C6
+   C10  CN2 C6 C7
+
+   CN3 C11 C12 CB1
+   C11  C12 CB1 C13
+   C12  CB1 C13 C14
+   CB1  C13 C14 CN3
+   C13  C14 CN3 C11
+   C14  CN3 C11 C12
+
+   CN4 C16 C15 CB2
+   C16  C15 CB2 C18
+   C15  CB2 C18 C17
+   CB2  C18 C17 CN4
+   C18  C17 CN4 C16
+   C17  CN4 C16 C15
+
+
+   CN5 C19 C20 C21
+   C19  C20 C21 C22
+   C20  C21 C22 C23
+   C21  C22 C23 CN5
+   C22  C23 CN5 C19
+   C23  CN5 C19 C20
+
+
+   CN6 C24 C25 C26
+   C24  C25 C26 C27
+   C25  C26 C27 C28
+   C26  C27 C28 CN6
+   C27  C28 CN6 C24
+   C28  CN6 C24 C25
+
+
+   CN2 C6  C7  CM1
+   CN6 C24 C25 CM2   
+   C9  C8  C7  CM1
+   C27 C26 C25 CM2
+
+   CN3 C11 C12 CB1
+   CN3 C14 C13 CB1
+
+   CN4 C17 C18 CB2
+   CN4 C16 C15 CB2
+
+;   C11 C12 CB1 C13
+;   C12 CB1 C13 C14
+;   C14 C13 CB1 C12 ?
+;   C13 CB1 C12 C11 ?
+
+
+;   C16 C15 CB2 C18
+;   C15 CB2 C18 C17
+;   C17 C18 CB2 C15 ?
+;   C18 CB2 C15 C16 ?
+
+   C11 C12 CB1 CB2
+   C14 C13 CB1 CB2
+   C17 C18 CB2 CB1
+   C16 C15 CB2 CB1
+
+   CB2 CB1 C12 C11
+   CB2 CB1 C13 C14
+   CB1 CB2 C18 C17
+   CB1 CB2 C15 C16
+
+
+;new2
+
+
+
+   NT1 CN1 C1  C5
+   NT1 CN1 C2  C3
+   NT1 CN2 C6  C7
+   NT1 CN2 C10 C9
+   NT1 CN3 C11 C12
+   NT1 CN3 C14 C13
+
+
+   NT2 CN4 C16 C15
+   NT2 CN4 C17 C18
+   NT2 CN5 C19 C20
+   NT2 CN5 C23 C22
+   NT2 CN6 C24 C25
+   NT2 CN6 C28 C27
+
+   CB1 CB2 C15 H11
+   CB1 CB2 C18 H12
+   CB2 CB1 C12 H14
+   CB2 CB1 C13 H17
+
+
+
+ [ exclusions ]
+
+
+; first ring
+
+; CN4 H12   
+; CN4 H11
+; CN4 CB2
+; C17 C15
+; C17 H11
+; C17 H10 ,prev H13
+; C18 C16
+; C18 H11 , prev H12
+; C18 H10 , prev H13
+; CB2 H13 
+; CB2 H10
+; C15 H13
+; C15 H12
+; C16 H13
+; C16 H12
+; H13 H12
+; H13 H11
+; H13 H10
+; H12 H11
+; H12 H10
+; H11 H10
+
+; second ring
+
+; CN3   H17    
+; CN3   H14    
+; CN3   CB1    
+; C14   C12    
+; C14   H14    
+; C14   H15  , prev H16
+; C13   C11    
+; C13   H14  , prev H16
+; C13   H15  , prev H16
+; CB1   H16    
+; CB1   H15    
+; C12   H16              
+; C12   H17             
+; C11   H16             
+; C11   H17             
+; H16   H17             
+; H16   H14             
+; H16   H15             
+; H17   H14             
+; H17   H15             
+; H14   H15 
+
+
+
+  ; between rings
+
+; C17 CB1
+; C16 CB1
+; C11 CB2
+; C12 CB2
+; H11 CB1
+; H12 CB1
+; H17 CB2
+; H14 CB2
+; C12 C18
+; C12 C15
+; C13 C15
+; C13 C18
+  
+  ; dihedral between rings
+  
+; H14 H11
+; H14 H12
+; H17 H11
+; H17 H12
+
+
+
+
+   ; connections to peripheral rings
+   
+;  H15  H22
+;  H15  H26
+;  H15  H21
+;  H15  H18
+;  
+;  H16  H22
+;  H16  H26
+;  H16  H21
+;  H16  H18
+;  
+;  H10  H1
+;  H10  H4
+;  H10  H9
+;  H10  H5
+;  
+;  H13 H1
+;  H13 H4
+;  H13 H9
+;  H13 H5
+   
+   ; central rings with methyl groups
+   
+   
+;  H10 HM1
+;  H10 HM2
+;  H10 HM3
+;  H13 HM1
+;  H13 HM2
+;  H13 HM3
+;  
+;  
+;  H5 HM1
+;  H5 HM2
+;  H5 HM3
+;  H9 HM1
+;  H9 HM2
+;  H9 HM3
+;  
+;  
+;  H15 HM4
+;  H15 HM5
+;  H15 HM6
+;  H16 HM4
+;  H16 HM5
+;  H16 HM6
+;  
+;  
+;  H22 HM4
+;  H22 HM5
+;  H22 HM6
+;  H26 HM4
+;  H26 HM5
+;  H26 HM6
+   
+   ; left methylated ring
+   
+;  H18 HM4
+;  H18 HM5
+;  H18 HM6
+;  
+;  H19 HM4
+;  H19 HM5
+;  H19 HM6
+;  
+;  CN2 HM4
+;  CN2 HM5
+;  CN2 HM6
+;  
+;  C9 HM4
+;  C9 HM5
+;  C9 HM6
+;  
+;  C10 CM1
+   
+   
+   ; right methylated ring
+   
+;  H1 HM1
+;  H1 HM2
+;  H1 HM3
+;  
+;  H2 HM1
+;  H2 HM2
+;  H2 HM3
+;  
+;  
+;  C27 HM1
+;  C27 HM2
+;  C27 HM3
+;  
+;  CN6 HM1
+;  CN6 HM2
+;  CN6 HM3
+;  
+;  C28 CM2
+
+
+
+
+
+

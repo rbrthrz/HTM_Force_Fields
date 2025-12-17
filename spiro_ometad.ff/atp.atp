@@ -1,0 +1,10 @@
+ NT          14.0067    ;  opls_902
+ CN           12.011    ;  opls_145
+ C            12.011    ;  opls_145
+ H             1.008    ;  opls_146
+ CI           12.011    ;  opls_145 aromatic C connected to O
+ CE           12.011    ;  opls_181  methoxy-methyl-C
+ O            15.994    ;  opls_180  methoxy-O
+ HO           1.008     ;  opls_140  methoxy-methyl-H
+ CT           12.011    ;  opls_515  tertiary C
+ CB           12.011    ;  opls_145 five-membered ring in the fluorene bridge

@@ -1,0 +1,733 @@
+[ bondedtypes ]
+; bonds   angles dihedrals impropers
+    1        1        3        2
+
+
+[ SOT ]
+ [ atoms ]
+ C1    C         -0.079679         1             ;    C1           C1       
+ CN1   CN         0.227022         1             ;    CN1          CN1  
+ C2    C         -0.217621         1             ;    C2           C2   
+ C3    C         -0.352068         1             ;    C3           C3   
+ CI1   CI         0.516786         1             ;    CI1          CI1  
+ C4    C         -0.487372         1             ;    C4           C4   
+ NT1   NT        -0.417421         1             ;    NT1          NT1  
+ CN2   CN         0.183430         1             ;    CN2          CN2  
+ C5    C         -0.254588         1             ;    C5           C5   
+ C6    C         -0.308436         1             ;    C6           C6   
+ CI2   CI         0.477613         1             ;    CI2          CI2  
+ C7    C         -0.439657         1             ;    C7           C7   
+ C8    C         -0.086534         1             ;    C8           C8   
+ O1    O         -0.334220         1             ;    O1           O1   
+ CE1   CE        -0.113853         1             ;    CE1          CE1  
+ O2    O         -0.317597         1             ;    O2           O2   
+ CE2   CE        -0.145934         1             ;    CE2          CE2  
+ CN3   CN         0.446098         1             ;    CN3          CN3  
+ C9    C         -0.355905         1             ;    C9           C9   
+ C10   C         -0.172400         1             ;    C10          C10  
+ CB1   CB        -0.044294         1             ;    CB1          C11  
+ CB2   CB         0.140411         1             ;    CB2          C12  
+ C11   C         -0.488601         1             ;    C11          C13  
+ CB3   CB         0.014738         1             ;    CB3          C14  
+ CB4   CB         0.048398         1             ;    CB4          C15  
+ CT    CT         0.138360         1             ;    CT           CT   
+ C12   C         -0.365591         1             ;    C12          C16  
+ CN4   CN         0.387663         1             ;    CN4          CN4  
+ C13   C         -0.369803         1             ;    C13          C17  
+ C14   C         -0.169695         1             ;    C14          C18  
+ NT2   NT        -0.372700         1             ;    NT2          NT2  
+ CN5   CN         0.241984         1             ;    CN5          CN5  
+ C15   C         -0.266617         1             ;    C15          C19  
+ C16   C         -0.309535         1             ;    C16          C20  
+ CI3   CI         0.474336         1             ;    CI3          CI3  
+ C17   C         -0.415094         1             ;    C17          C21  
+ C18   C         -0.146867         1             ;    C18          C22  
+ O3    O         -0.326593         1             ;    O3           O3   
+ CE3   CE        -0.138998         1             ;    CE3          CE3  
+ CN6   CN         0.121893         1             ;    CN6          CN6  
+ C19   C         -0.002588         1             ;    C19          C23  
+ C20   C         -0.521754         1             ;    C20          C24  
+ CI4   CI         0.506344         1             ;    CI4          CI4  
+ C21   C         -0.332086         1             ;    C21          C25  
+ C22   C         -0.221781         1             ;    C22          C26  
+ O4    O         -0.317566         1             ;    O4           O4   
+ CE4   CE        -0.146842         1             ;    CE4          CE4  
+ H1    H          0.187709         1             ;    H1           H1   
+ H2    H          0.205203         1             ;    H2           H2   
+ H3    H          0.162490         1             ;    H3           H3   
+ H4    H          0.163196         1             ;    H4           H4   
+ H5    H          0.194364         1             ;    H5           H5   
+ H6    H          0.212404         1             ;    H6           H6   
+ H7    H          0.153029         1             ;    H7           H7   
+ H8    H          0.227316         1             ;    H8           H8   
+ H9    H          0.170113         1             ;    H9           H9   
+ H10   H          0.185029         1             ;    H10          H10  
+ HO1   HO         0.085519         1             ;    HO1          HO1  
+ HO2   HO         0.124848         1             ;    HO2          HO2  
+ HO3   HO         0.087417         1             ;    HO3          HO3  
+ H11   H          0.191830         1             ;    H11          H11  
+ H12   H          0.168333         1             ;    H12          H12  
+ H13   H          0.190974         1             ;    H13          H13  
+ H14   H          0.164175         1             ;    H14          H14  
+ HO4   HO         0.086109         1             ;    HO4          HO4  
+ HO5   HO         0.084968         1             ;    HO5          HO5  
+ HO6   HO         0.125087         1             ;    HO6          HO6  
+ H15   H          0.186518         1             ;    H15          H15                            
+ H16   H          0.168114         1             ;    H16          H16                            
+ H17   H          0.200311         1             ;    H17          H17                            
+ H18   H          0.151791         1             ;    H18          H18                            
+ HO7   HO         0.080775         1             ;    HO7          HO7                            
+ HO8   HO         0.078316         1             ;    HO8          HO8                            
+ HO9   HO         0.118003         1             ;    HO9          HO9                            
+ H19   H          0.186202         1             ;    H19          H19                            
+ H20   H          0.176543         1             ;    H20          H20                            
+ H21   H          0.206312         1             ;    H21          H21                            
+ H22   H          0.152398         1             ;    H22          H22                            
+ HO10  HO         0.122061         1             ;    HO10         HO10                           
+ HO11  HO         0.089754         1             ;    HO11         HO11                           
+ HO12  HO         0.093613         1             ;    HO12         HO12                      
+ C23   C         -0.141409         1             ;    C23          C27   
+ CN7   CN         0.214292         1             ;    CN7          CN7    
+ C24   C         -0.225976         1             ;    C24          C28     
+ C25   C         -0.337543         1             ;    C25          C29     
+ CI5   CI         0.471765         1             ;    CI5          CI5    
+ C26   C         -0.407693         1             ;    C26          C30   
+ NT3   NT        -0.372803         1             ;    NT3          NT3    
+ CN8   CN         0.195536         1             ;    CN8          CN8    
+ C27   C         -0.288762         1             ;    C27          C31     
+ C28   C         -0.282249         1             ;    C28          C32     
+ CI6   CI         0.472802         1             ;    CI6          CI6     
+ C29   C         -0.439350         1             ;    C29          C33     
+ C30   C         -0.099293         1             ;    C30          C34     
+ O5    O         -0.333080         1             ;    O5           O5      
+ CE5   CE        -0.124314         1             ;    CE5          CE5    
+ O6    O         -0.312817         1             ;    O6           O6     
+ CE6   CE        -0.143474         1             ;    CE6          CE6    
+ CN9   CN         0.430179         1             ;    CN9          CN9    
+ C31   C         -0.377311         1             ;    C31          C35     
+ C32   C         -0.147759         1             ;    C32          C36     
+ CB5   CB        -0.046611         1             ;    CB5          C37     
+ CB6   CB         0.138546         1             ;    CB6          C38     
+ C33   C         -0.459517         1             ;    C33          C39     
+ CB7   CB         0.006670         1             ;    CB7          C40     
+ CB8   CB         0.062258         1             ;    CB8          C41     
+ C34   C         -0.370651         1             ;    C34          C42     
+ CN10  CN         0.384476         1             ;    CN10         CN10  
+ C35   C         -0.363568         1             ;    C35          C43   
+ C36   C         -0.173069         1             ;    C36          C44   
+ NT4   NT        -0.382508         1             ;    NT4          NT4    
+ CN11  CN         0.259363         1             ;    CN11         CN11   
+ C37   C         -0.267264         1             ;    C37          C45     
+ C38   C         -0.318277         1             ;    C38          C46     
+ CI7   CI         0.484357         1             ;    CI7          CI7    
+ C39   C         -0.412869         1             ;    C39          C47   
+ C40   C         -0.165654         1             ;    C40          C48   
+ O7    O         -0.329463         1             ;    O7           O7     
+ CE7   CE        -0.137287         1             ;    CE7          CE7    
+ CN12  CN         0.145409         1             ;    CN12         CN12  
+ C41   C         -0.017706         1             ;    C41          C49     
+ C42   C         -0.529742         1             ;    C42          C50     
+ CI8   CI         0.508617         1             ;    CI8          CI8     
+ C43   C         -0.329276         1             ;    C43          C51     
+ C44   C         -0.231031         1             ;    C44          C52     
+ O8    O         -0.314045         1             ;    O8           O8      
+ CE8   CE        -0.163372         1             ;    CE8          CE8    
+ H23   H          0.190366         1             ;    H23          H23     
+ H24   H          0.202409         1             ;    H24          H24     
+ H25   H          0.164236         1             ;    H25          H25     
+ H26   H          0.157686         1             ;    H26          H26     
+ H27   H          0.198752         1             ;    H27          H27     
+ H28   H          0.209154         1             ;    H28          H28     
+ H29   H          0.157054         1             ;    H29          H29     
+ H30   H          0.233106         1             ;    H30          H30     
+ H31   H          0.170606         1             ;    H31          H31     
+ H32   H          0.185328         1             ;    H32          H32     
+ HO13  HO         0.090310         1             ;    HO13         HO13  
+ HO14  HO         0.128887         1             ;    HO14         HO14  
+ HO15  HO         0.091050         1             ;    HO15         HO15  
+ H33   H          0.189645         1             ;    H33          H33     
+ H34   H          0.171754         1             ;    H34          H34     
+ H35   H          0.189727         1             ;    H35          H35     
+ H36   H          0.170318         1             ;    H36          H36     
+ HO16  HO         0.085291         1             ;    HO16         HO16    
+ HO17  HO         0.083448         1             ;    HO17         HO17    
+ HO18  HO         0.125432         1             ;    HO18         HO18    
+ H37   H          0.197050         1             ;    H37          H37     
+ H38   H          0.162499         1             ;    H38          H38     
+ H39   H          0.200953         1             ;    H39          H39     
+ H40   H          0.158640         1             ;    H40          H40     
+ HO19  HO         0.081383         1             ;    HO19         HO19    
+ HO20  HO         0.082271         1             ;    HO20         HO20    
+ HO21  HO         0.121217         1             ;    HO21         HO21    
+ H41   H          0.184673         1             ;    H41          H41     
+ H42   H          0.174493         1             ;    H42          H42     
+ H43   H          0.187103         1             ;    H43          H43     
+ H44   H          0.159962         1             ;    H44          H44     
+ HO22  HO         0.121268         1             ;    HO22         HO22    
+ HO23  HO         0.088307         1             ;    HO23         HO23    
+ HO24  HO         0.091481         1             ;    HO24         HO24    
+
+[ bonds ]
+
+ C1 H22                     
+ C1 C4                     
+ C1 CN1                     
+ CN1 NT1                     
+ CN1 C2                     
+ C2 C3                    
+ C2 H19                     
+ C3 CI1                     
+ C3 H20                     
+ CI1 C4                     
+ CI1 O2                     
+ C4 H21                     
+ NT1 CN3                     
+ NT1 CN2                     
+ CN2 C5                     
+ CN2 C8                     
+ C5 H15                     
+ C5 C6                   
+ C6 H16                     
+ C6 CI2                     
+ CI2 O1                     
+ CI2 C7                     
+ C7 C8                    
+ C7 H17                     
+ C8 H18                     
+ O1 CE1                     
+ CE1 HO8                     
+ CE1 HO9                     
+ CE1 HO7                     
+ O2 CE2                     
+ CE2 HO11                     
+ CE2 HO10                     
+ CE2 HO12                     
+ CN3 C9                  
+ CN3 C11                  
+ C9 C10                   
+ C9 H5                   
+ C10 H4                     
+ C10 CB1                     
+ CB1 CB3                     
+ CB1 CB2                     
+ CB2 CT                     
+ CB2 C11                     
+ C11 H6                     
+ CB3 C14                     
+ CB3 CB4                     
+ CB4 C12                     
+ CB4 CT                     
+ CT CB8                     
+ CT CB6                     
+ C12 CN4                     
+ C12 H1                     
+ CN4 C13                     
+ CN4 NT2                     
+ C13 H2                     
+ C13 C14                     
+ C14 H3                     
+ NT2 CN6                     
+ NT2 CN5                     
+ CN5 C18                     
+ CN5 C15                     
+ C15 H11                     
+ C15 C16                     
+ C15 C16                     
+ C16 CI3                     
+ C16 H12                     
+ CI3 C17                     
+ CI3 C17                     
+ CI3 O3                     
+ C17 C18                     
+ C17 H13                     
+ C18 H14                     
+ O3 CE3                     
+ CE3 HO5                     
+ CE3 HO6                     
+ CE3 HO4                     
+ CN6 C22                     
+ CN6 C19                     
+ C19 C20                     
+ C19 H7                     
+ C20 CI4                     
+ C20 H8                     
+ CI4 O4                     
+ CI4 C21                     
+ C21 H9                     
+ C21 C22                     
+ C22 H10                     
+ O4 CE4                     
+ CE4 HO3                     
+ CE4 HO2                     
+ CE4 HO1                     
+ C23 C26                     
+ C23 H44                     
+ C23 CN7                     
+ CN7 C24                     
+ CN7 NT3                     
+ C24 C25                     
+ C24 H41                     
+ C25 CI5                     
+ C25 H42                     
+ CI5 O6                     
+ CI5 C26                     
+ C26 H43                     
+ NT3 CN9                     
+ NT3 CN8                     
+ CN8 C30                     
+ CN8 C27                     
+ C27 H37                     
+ C27 C28                     
+ C28 CI6                     
+ C28 H38                     
+ CI6 C29                     
+ CI6 O5                     
+ C29 C30                     
+ C29 H39                     
+ C30 H40                     
+ O5 CE5                     
+ CE5 HO19                    
+ CE5 HO20                    
+ CE5 HO21                    
+ O6 CE6                   
+ CE6 HO22                   
+ CE6 HO24                   
+ CE6 HO23                    
+ CN9 C33                     
+ CN9 C31                     
+ C31 C32                     
+ C31 H27                     
+ C32 CB5                     
+ C32 H26                     
+ CB5 CB7                     
+ CB5 CB6                     
+ CB6 C33                     
+ C33 H28                     
+ CB7 CB8                     
+ CB7 C36                     
+ CB8 C34                     
+ C34 H23                     
+ C34 CN10                     
+ CN10 NT4                     
+ CN10 C35                     
+ C35 H24                     
+ C35 C36                     
+ C36 H25                     
+ NT4 CN11                     
+ NT4 CN12                     
+ CN11 C37                     
+ CN11 C37                     
+ CN11 C40                     
+ C37 C38                     
+ C37 H33                     
+ C38 H34                     
+ C38 CI7                     
+ CI7 O7                   
+ CI7 C39                     
+ C39 H35                     
+ C39 C40                     
+ C40 H36                     
+ O7 CE7                    
+ CE7 HO18                     
+ CE7 HO17                     
+ CE7 HO16                     
+ CN12 C44                     
+ CN12 C41                     
+ C41 C42                     
+ C41 H29                     
+ C42 CI8                     
+ C42 H30                     
+ CI8 C43                     
+ CI8 O8                    
+ C43 H31                     
+ C43 C44                     
+ C44 H32                     
+ O8 CE8                   
+ CE8 HO13                    
+ CE8 HO15                    
+ CE8 HO14                   
+
+
+
+ [ dihedrals ]
+ CN1  NT1  CN2 C5                                     
+ CN1  NT1  CN2 C8                                    
+ CN1  NT1  CN3 C9                                    
+ CN1  NT1  CN3 C11                                   
+ CN2  NT1  CN1 C1                                    
+ CN2  NT1  CN1 C2                                    
+ CN2  NT1  CN3 C9                                    
+ CN2  NT1  CN3 C11                                   
+ CN3  NT1  CN1 C1                                    
+ CN3  NT1  CN1 C2                                    
+ CN3  NT1  CN2 C5                                    
+ CN3  NT1  CN2 C8                                    
+                                                      
+                                                      
+ CN4   NT2  CN5 C15                                                         
+ CN4   NT2  CN5 C18                                          
+ CN4   NT2  CN6 C19                                          
+ CN4   NT2  CN6 C22                                          
+ CN5   NT2  CN4 C12                                          
+ CN5   NT2  CN4 C13                                          
+ CN5   NT2  CN6 C19                                          
+ CN5   NT2  CN6 C22                                          
+ CN6   NT2  CN4 C12                                          
+ CN6   NT2  CN4 C13                                          
+ CN6   NT2  CN5 C15                                          
+ CN6   NT2  CN5 C18                                          
+
+
+ C3 CI1 O2 CE2                                           
+ C4 CI1 O2 CE2                                    
+ C6 CI2 O1 CE1                                    
+ C7 CI2 O1 CE1                                    
+ C16 CI3 O3 CE3                                   
+ C17 CI3 O3 CE3                                   
+ C20 CI4 O4 CE4                                   
+ C21 CI4 O4 CE4                                   
+                                                      
+ CI2  O1  CE1  HO7                                    
+ CI2  O1  CE1  HO8                                    
+ CI2  O1  CE1  HO9                                    
+                                                      
+ CI1  O2  CE2  HO10                                   
+ CI1  O2  CE2  HO11                                   
+ CI1  O2  CE2  HO12                                   
+                                                      
+ CI3  O3  CE3  HO4                                    
+ CI3  O3  CE3  HO5                                    
+ CI3  O3  CE3  HO6                                    
+                                                       
+ CI4  O4  CE4  HO1                                    
+ CI4  O4  CE4  HO2                                    
+ CI4  O4  CE4  HO3                                    
+
+; second ftpd unit 
+  
+ CN7  NT3  CN8  C30 ;  C23    
+ CN7  NT3  CN8  C27 ;  C34
+ CN7  NT3  CN9  C31 ;  C35
+ CN7  NT3  CN9  C33 ;  C39
+ CN8  NT3  CN7  C23 ;  C27
+ CN8  NT3  CN7  C24 ;  C28
+ CN8  NT3  CN9  C31 ;  C35
+ CN8  NT3  CN9  C33 ;  C39
+ CN9  NT3  CN7  C23 ;  C27
+ CN9  NT3  CN7  C24 ;  C28
+ CN9  NT3  CN8  C30 ;  C31
+ CN9  NT3  CN8  C27 ;  C34
+                   
+                   
+ CN10   NT4 CN11  C37
+ CN10   NT4 CN11  C40
+ CN10   NT4 CN12  C41
+ CN10   NT4 CN12  C44
+ CN11   NT4 CN10  C34
+ CN11   NT4 CN10  C35
+ CN11   NT4 CN12  C41
+ CN11   NT4 CN12  C44
+ CN12   NT4 CN10  C34
+ CN12   NT4 CN10  C35
+ CN12   NT4 CN11  C37
+ CN12   NT4 CN11  C40
+                    
+                    
+ C25 CI5 O6 CE6     
+ C26 CI5 O6 CE6
+ C28 CI6 O5 CE5
+ C29 CI6 O5 CE5
+ C38 CI7 O7 CE7
+ C39 CI7 O7 CE7
+ C42 CI8 O8 CE8
+ C43 CI8 O8 CE8
+                   
+ CI6  O5  CE5  HO19
+ CI6  O5  CE5  HO20
+ CI6  O5  CE5  HO21
+                   
+ CI5  O6  CE6  HO22
+ CI5  O6  CE6  HO23
+ CI5  O6  CE6  HO24
+                   
+ CI7  O7  CE7  HO16
+ CI7  O7  CE7  HO17
+ CI7  O7  CE7  HO18
+                    
+ CI8  O8  CE8  HO13
+ CI8  O8  CE8  HO14
+ CI8  O8  CE8  HO15
+
+
+
+
+[ impropers ]
+
+   NT1    CN1  CN2  CN3                                  
+   NT2    CN4  CN5  CN6                                  
+                                     
+   NT1    C2   C3  CI1                                   
+   NT1    C1   C4  CI1                                   
+   NT1    C5   C6  CI2                                      
+   NT1    C8   C7  CI2                                      
+   NT1    C9   C10 CB1                                      
+   NT1    C11  CB2 CB1                                      
+                                                         
+                                                         
+   NT2    C18  C17 CI3                                   
+   NT2    C15  C16 CI3                                    
+   NT2    C22  C21 CI4                                    
+   NT2    C19  C20 CI4                                    
+   NT2    C13  C14  CB3                                  
+   NT2    C12  CB4 CB3                                    
+
+
+   C1    CN1  C2   H19                                    
+   CN1   C2   C3   H20                                    
+   C2    C3   CI1  O2                                    
+   C3    CI1   C4  H21                                    
+   CI1   C4   C1   H22                                    
+
+   C5    CN2  C8   H18                                    
+   CN2   C8   C7   H17                                    
+   C8    C7   CI2  O1                                    
+   C7    CI2  C6   H16                                    
+   CI2   C6   C5   H15                                    
+
+   C9   CN3  C11   H6  
+   CB2   CB1  C10  H4
+   CB1   C10  C9   H5                                    
+
+   C13   CN4  C12  H1                                       
+   CB4   CB3  C14  H3                                   
+   CB3   C14  C13  H2                                    
+
+   C15   CN5  C18  H14                                   
+   CN5   C18  C17  H13                                   
+   C18   C17  CI3  O3                                  
+   C17   CI3  C16  H12                                  
+   CI3   C16  C15  H11                                  
+
+   C19   CN6  C22  H10                                   
+   CN6   C22  C21  H9                                    
+   C22   C21  CI4  O4                                  
+   C21   CI4  C20  H8                                   
+   CI4   C20  C19  H7                                   
+
+
+   CN1 C2 C3 CI1                                    
+   C2  C3 CI1 C4                                     
+   C3  CI1 C4 C1                                     
+   CI1 C4 C1 CN1                                    
+   C4  C1 CN1 C2                                     
+   C1  CN1 C2 C3                                     
+
+   CN2 C8 C7 CI2                                    
+   C8  C7 CI2 C6                                    
+   C7  CI2 C6 C5                                     
+   CI2  C6 C5 CN2                                    
+   C6  C5 CN2 C8                                     
+   C5  CN2 C8 C7                                     
+
+   CN3 C11 CB2 CB1                                  
+   C11  CB2 CB1 C10                                  
+   CB2  CB1 C10 C9                                   
+   CB1  C10 C9 CN3                                   
+   C10  C9 CN3 C11                                   
+   C9  CN3 C11 CB2                                   
+
+   CN4 C12 CB4 CB3                                   
+   C12  CB4 CB3 C14                                  
+   CB4  CB3 C14 C13                                  
+   CB3  C14 C13 CN4                                   
+   C14  C13 CN4 C12                                   
+   C13  CN4 C12 CB4                                   
+
+
+   CN5 C15 C16 CI3                                   
+   C15  C16 CI3 C17                                  
+   C16  CI3 C17 C18                                  
+   CI3  C17 C18 CN5                                   
+   C17  C18 CN5 C15                                   
+   C18  CN5 C15 C16                                   
+
+
+   CN6 C19 C20 CI4                                     
+   C19  C20 CI4 C21                                  
+   C20  CI4 C21 C22                                  
+   CI4  C21 C22 CN6                                   
+   C21  C22 CN6 C19                                   
+   C22  CN6 C19 C20                                   
+
+
+ ;   CB2 CT CB4 C12                                    
+ ;   C11 CB2 CT C12                                                
+ ;  CB1 CB2 CT C16
+ ;  CB3 CB4 CT C12
+
+;new2
+
+
+
+   NT1 CN1 C2  C3                                       
+   NT1 CN1 C1  C4                                    
+   NT1 CN2 C8  C7                                    
+   NT1 CN2 C5 C6                                     
+   NT1 CN3 C9 C10                                    
+   NT1 CN3 C11 CB2                                   
+
+
+   NT2 CN4 C12 CB4                                     
+   NT2 CN4 C13 C14                                   
+   NT2 CN5 C15 C16                                   
+   NT2 CN5 C18 C17                                   
+   NT2 CN6 C22 C21                                   
+   NT2 CN6 C19 C20                                                                   
+
+
+;new new
+
+C10 CB1 CB3 C14
+
+C32 CB5 CB7 C36
+
+
+; second ftpd unit
+
+ NT3  CN7  CN8  CN9  
+ NT4  CN10  CN11  CN12
+  
+ NT3    C24   C25  CI5 
+ NT3    C23   C26  CI5  
+ NT3    C27   C28  CI6  
+ NT3    C30   C29  CI6  
+ NT3    C31   C32  CB5  
+ NT3    C33   CB6  CB5  
+                      
+                      
+ NT4    C40  C39 CI7 
+ NT4    C37  C38 CI7  
+ NT4    C44  C43 CI8  
+ NT4    C41  C42 CI8  
+ NT4    C35  C36 CB7     
+ NT4    C34  CB8 CB7       
+                                                  
+                                                  
+ C23    CN7  C24   H41
+ CN7   C24   C25   H42
+ C24    C25   CI5  O6
+ C25    CI5   C26  H43
+ CI5   C26   C23   H44
+                                                  
+ C27    CN8  C30   H40
+ CN8   C30   C29   H39
+ C30    C29   CI6  O5
+ C29    CI6  C28   H38
+ CI6   C28   C27   H37
+                                                  
+ C31   CN9  C33   H28 
+ CB6   CB5  C32  H26
+ CB5   C32  C31   H27
+                                                  
+ C35   CN10  C34  H23   
+ CB8   CB7  C36  H25
+ CB7   C36  C35  H24 
+                                                  
+ C37   CN11  C40  H36
+ CN11   C40  C39  H35
+ C40   C39  CI7  O7
+ C39   CI7  C38  H34
+ CI7   C38  C37  H33
+                                                  
+ C41   CN12  C44  H32
+ CN12   C44  C43  H31
+ C44   C43  CI8  O8
+ C43   CI8  C42  H30
+ CI8   C42  C41  H29
+                                                  
+                                                  
+ CN7 C24 C25 CI5
+ C24  C25 CI5 C26
+ C25  CI5 C26 C23
+ CI5 C26 C23 CN7
+ C26  C23 CN7 C24
+ C23  CN7 C24 C25
+                                                  
+ CN8 C30 C29 CI6
+ C30  C29 CI6 C28
+ C29  CI6 C28 C27
+ CI6  C28 C27 CN8
+ C28  C27 CN8 C30
+ C27  CN8 C30 C29
+                                                  
+ CN9 C33 CB6 CB5
+ C33  CB6 CB5 C32
+ CB6  CB5 C32 C31
+ CB5  C32 C31 CN9
+ C32  C31 CN9 C33
+ C31  CN9 C33 CB6
+                                                  
+ CN10 C34 CB8 CB7
+ C34  CB8 CB7 C36
+ CB8  CB7 C36 C35
+ CB7  C36 C35 CN10
+ C36  C35 CN10 C34
+ C35  CN10 C34 CB8
+                                                  
+                                                  
+ CN11 C37 C38 CI7
+ C37  C38 CI7 C39
+ C38  CI7 C39 C40
+ CI7  C39 C40 CN11
+ C39  C40 CN11 C37
+ C40  CN11 C37 C38
+                                                  
+                                                  
+ CN12 C41 C42 CI8  
+ C41  C42 CI8 C43
+ C42  CI8 C43 C44
+ CI8  C43 C44 CN12
+ C43  C44 CN12 C41
+ C44  CN12 C41 C42
+                                                  
+                                                  
+; CB6 CT CB8 C34  
+; C41 CB6 CT C34              
+                                                  
+;new2                                                  
+                                                  
+ NT3 CN7 C24  C25   
+ NT3 CN7 C23  C26
+ NT3 CN8 C30  C29
+ NT3 CN8 C27  C28
+ NT3 CN9 C31  C32
+ NT3 CN9 C33  CB6
+                                                  
+                                                  
+ NT4 CN10 C34 CB8  
+ NT4 CN10 C35 C36
+ NT4 CN11 C37 C38
+ NT4 CN11 C40 C39
+ NT4 CN12 C44 C43
+ NT4 CN12 C41 C42
+
+; middle crossing unit
+               
+
+;CB1 CB2 C11 CN3
+;CB1 CB2 C11 H6
+;CT CB2 C11 CN3
+;CT CB2 C11 H6
+
+;CB1 CB2 CT CB6
+;CB2 CT CB6 CB5
+;CB4 CT CB6 CB5
+
+
+
+
+
+
+
+
+
